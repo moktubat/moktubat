@@ -1,34 +1,28 @@
-<img align="center" src="https://i.ibb.co/jkbz9Q3/Untitled-2-8.png" alt="moktubat" />
-<h1 align="center">Hi 👋, I'm Moktubat Jaman</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh.</h3>
+# Moktubat Jaman
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=moktubat&label=Profile%20views&color=0e75b6&style=flat" alt="moktubat" /> </p>
+**Software Engineer · React, Next.js, TypeScript, Node.js**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=moktubat" alt="moktubat" /></a> </p>
+Dhaka, Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
-- 🌱 I’m currently learning **Redux, Next.Js, Mongos**
+I build full-stack web applications for businesses: REST APIs, payment integrations, e-commerce and business websites. 3+ years of professional experience, currently Software Engineer at Jamroll Studio.
 
-- 👨‍💻 All of my projects are available at [https://moktubat-portfolio.netlify.app/](https://moktubat-portfolio.netlify.app/)
+Client work includes a live sports-facility booking platform with online payments, an admin dashboard and an automated test suite. Its source code is private and client-owned.
 
-- 💬 Ask me about **MERN-Stack Development**
+## Featured projects
 
-- 📫 How to reach me **moktubatjaman@gmail.com**
+- **[Order Management API](https://github.com/moktubat/order-management-api)**: Express + TypeScript + Prisma/PostgreSQL API with Stripe and PayPal payments, signature-verified webhooks, Socket.io order updates and Zod validation.
+- **[Portfolio website](https://github.com/moktubat/mj)**: source of [moktubat.vercel.app](https://moktubat.vercel.app), built with Next.js, with case studies, SEO and a Gemini-powered assistant.
+- **[CraftCV](https://github.com/moktubat/craftcv)**: resume builder with live preview and PDF export. [Live demo](https://craftcv-web.vercel.app)
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1L1WMy0F2QvBhxhumRD6W1VNAQ6ZOkveA/view](https://drive.google.com/file/d/1L1WMy0F2QvBhxhumRD6W1VNAQ6ZOkveA/view)
+## Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/shadhinreja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shadhinreja" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/moktubat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="moktubat" height="30" width="40" /></a>
-<a href="https://fb.com/shadhin.reja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shadhin.reja" height="30" width="40" /></a>
-<a href="https://instagram.com/shadhin.reja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shadhin.reja" height="30" width="40" /></a>
-</p>
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, GSAP
+- **Backend:** Node.js, Express, REST APIs, MongoDB/Mongoose, PostgreSQL/Prisma, Zod
+- **Payments and integrations:** Stripe, PayPal, bKash, Cloudinary, Resend
+- **Testing:** Vitest, Supertest, Playwright
+- **CMS:** WordPress, WooCommerce, Sanity
+- **Also:** Docker (recent), Git, Vercel
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+## Contact
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=moktubat&show_icons=true&locale=en&layout=compact" alt="moktubat" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=moktubat&show_icons=true&locale=en" alt="moktubat" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=moktubat&" alt="moktubat" /></p>
+[Portfolio](https://moktubat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/moktubat/) · [X](https://x.com/moktubat) · [Resume](https://drive.google.com/file/d/1L1WMy0F2QvBhxhumRD6W1VNAQ6ZOkveA/view) · moktubatjaman@gmail.com
